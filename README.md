@@ -13,12 +13,12 @@
 	
 # relier à la API
 ## /health 
-	type: GET API
+	type: GET REQUET
 	api simple qui retourner un JSON simple
 
 
 ## /notes/{note-id} :
-	type: GET API
+	type: GET REQUET
 	****************************
 	--path parametre---
 	note_id: entier
@@ -27,7 +27,7 @@
 	retourner un JSON :de forme:	cas succes=> {"titre":titre-de-note,"contenue":contenue-de-note}
 									cas echec=> {"erreur":"note inexistant"}	 
 ## /creat_note/{note-id}
-	type: GET API
+	type: POST REQUET
 	****************************
 	-----path parametre----
 	note_id: entier
